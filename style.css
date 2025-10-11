@@ -1,0 +1,105 @@
+/* ====== GAYA UMUM (FORM & HASIL) ====== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e6f4f1, #f2faff);
+    margin: 0;
+    padding: 0;
+    color: #033d3d;
+}
+
+h2 {
+    text-align: center;
+    background-color: #009688;
+    color: white;
+    padding: 15px;
+    margin: 0 0 25px 0;
+    border-bottom: 4px solid #00796b;
+    border-radius: 0 0 10px 10px;
+}
+
+/* ====== FORM STYLE ====== */
+form {
+    width: 50%;
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 150, 136, 0.2);
+}
+
+label, input {
+    display: block;
+    width: 100%;
+    font-size: 15px;
+}
+
+input[type="text"],
+input[type="date"] {
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    background-color: #f9fdfa;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+    border-color: #009688;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 150, 136, 0.5);
+}
+
+/* ====== TOMBOL ====== */
+input[type="submit"] {
+    background-color: #009688;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #00796b;
+}
+
+/* ====== HALAMAN HASIL (post.php) ====== */
+.result {
+    width: 50%;
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 150, 136, 0.2);
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.result strong {
+    color: #009688;
+}
+
+/* ====== LINK KEMBALI (opsional) ====== */
+a {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    text-decoration: none;
+    color: #009688;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 2px solid #009688;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #009688;
+    color: white;
+}
